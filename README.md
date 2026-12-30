@@ -2,7 +2,7 @@
 
 I build web apps and browser extensions in **TypeScript**. Most of my work is on React front ends, plus some NestJS on the back end.
 
-[![Merged PRs at lulabs-org](https://img.shields.io/github/issues-search?query=author%3Apizht%20org%3Alulabs-org%20is%3Apr%20is%3Amerged&label=merged%20PRs%20at%20lulabs-org&color=2ea44f)](https://github.com/pulls?q=author%3Apizht+org%3Alulabs-org+is%3Apr+is%3Amerged)
+[![Merged PRs to Nove](https://img.shields.io/github/issues-search?query=author%3Apizht%20repo%3Alulabs-org%2Fnove%20repo%3Alulabs-org%2Fnove-admin%20is%3Apr%20is%3Amerged&label=merged%20PRs%20to%20Nove&color=2ea44f)](https://github.com/search?type=pullrequests&q=author%3Apizht+repo%3Alulabs-org%2Fnove+repo%3Alulabs-org%2Fnove-admin+is%3Amerged)
 [![Chrome Web Store](https://img.shields.io/chrome-web-store/v/deacmbdliiaodgpinfjdkmfllcflikfp?label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/timer-for-khan-academy/deacmbdliiaodgpinfjdkmfllcflikfp)
 
 ## My project
@@ -27,6 +27,6 @@ I contribute to this at [lulabs-org](https://github.com/lulabs-org).
 
 ## Tools I use
 
-**Front end:** React, Next.js, TanStack Query, Ant Design, Tailwind CSS<br>
+**Front end:** React, TanStack Query, Ant Design<br>
 **Back end:** NestJS, Prisma, PostgreSQL, Redis<br>
 **Testing and build:** Vitest, fast-check, esbuild, GitHub Actions

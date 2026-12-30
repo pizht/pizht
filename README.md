@@ -17,14 +17,13 @@ A Chrome and Edge extension that times each Khan Academy question and lists the 
 
 **[Install from the Chrome Web Store](https://chromewebstore.google.com/detail/timer-for-khan-academy/deacmbdliiaodgpinfjdkmfllcflikfp)**
 
-## Team projects
+## Team project
 
-I contribute to these at [lulabs-org](https://github.com/lulabs-org).
+I contribute to this at [lulabs-org](https://github.com/lulabs-org).
 
 | Project | What I worked on |
 | --- | --- |
 | **[Nove](https://github.com/lulabs-org/nove)**<br>Platform for an organization's meetings, files and orders | [Revoking all of a user's access tokens at once](https://github.com/lulabs-org/nove/pull/415)<br>[Stopping late responses from overwriting the current folder](https://github.com/lulabs-org/nove/pull/579)<br>[Order tags](https://github.com/lulabs-org/nove/pull/535) and [user tags](https://github.com/lulabs-org/nove/pull/552) |
-| **[Covercast](https://github.com/lulabs-org/covercast)**<br>Editor for livestream backgrounds, used as an OBS browser source | [Undo and redo](https://github.com/lulabs-org/covercast/pull/19)<br>[Multi-select and alignment guides](https://github.com/lulabs-org/covercast/pull/14)<br>[Splitting the main editor into hooks and components](https://github.com/lulabs-org/covercast/pull/28) |
 
 ## Tools I use
 
